@@ -13,5 +13,8 @@
   },
   "1.1.2": {
     "en": "Fixed typo in readme"
+  },
+  "1.1.3": {
+    "en": "Update dependencies"
   }
 }
